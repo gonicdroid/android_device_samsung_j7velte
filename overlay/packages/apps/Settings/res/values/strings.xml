@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- xd. About Phone -->
-    <string name="xd_device_name_summary">Galaxy J7 Neo / Core</string>
+    <string name="xd_device_name_summary">Galaxy J7 Neo</string>
     <string name="xd_chipset_type_summary">Exynos 7870 Octa</string>
     <string name="xd_gpu_summary">Mali-T830 MP1</string>
     <string name="xd_camera_mp_summary">13 MP / 5 MP</string>
