@@ -14,4 +14,4 @@
 # limitations under the License.
 #
 
-$(call inherit-product, device/samsung/j7velte/lineage_j7velte.mk)
+$(call inherit-product, device/samsung/j7velte/qassa_j7velte.mk)

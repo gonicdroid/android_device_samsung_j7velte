@@ -14,8 +14,9 @@
 # limitations under the License.
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_j7velte.mk
+    $(LOCAL_DIR)/qassa_j7velte.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_j7velte-userdebug \
-    lineage_j7velte-eng
+    qassa_j7velte-userdebug \
+    qassa_j7velte-user \
+    qassa_j7velte-eng
