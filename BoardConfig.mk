@@ -24,3 +24,6 @@ BOARD_USERDATAIMAGE_PARTITION_SIZE := 10737418240
 
 # Touch
 DEVICE_MANIFEST_FILE += device/samsung/universal7870-common/manifest_touch_glove.xml
+
+# LiveDisplay
+DEVICE_MANIFEST_FILE += device/samsung/universal7870-common/manifest_livedisplay.xml
