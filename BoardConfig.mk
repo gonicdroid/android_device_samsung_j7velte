@@ -21,3 +21,6 @@ TARGET_OTA_ASSERT_DEVICE := j7velte
 
 # Partitions
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 10737418240
+
+# Touch
+DEVICE_MANIFEST_FILE += device/samsung/universal7870-common/manifest_touch_glove.xml
