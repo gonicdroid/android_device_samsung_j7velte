@@ -47,8 +47,8 @@ PRODUCT_NAME := lineage_j7velte
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="j7velteub-user 9 PPR1.180610.011 J701MUBUBCZC2 release-keys" \
-    PRODUCT_NAME="j7velteub"
+    BuildDesc="j7velteub-user 9 PPR1.180610.011 J701MUBUBCZC2 release-keys" \
+    SystemName=j7velteub
 
 # Set the build fingerprint
 BUILD_FINGERPRINT := samsung/j7velteub/j7velte:9/PPR1.180610.011/J701MUBUBCZC2:user/release-keys
